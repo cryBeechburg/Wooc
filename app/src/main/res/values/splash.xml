@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App 全局基础主题（AppCompat 子类，适配所有 Activity） -->
+    <style name="Theme.Splash" parent="Theme.AppCompat.Light.NoActionBar">
+    </style>
+
+
+    <!-- SplashActivity 专属主题：设置启动页背景（Logo+纯色） -->
+    <style name="Theme.Test001.Splash" parent="Theme.Splash">
+        <!-- 核心：启动页背景（Logo 居中 + 纯色底） -->
+        <item name="android:windowBackground">@drawable/splash_logo</item>
+        <!-- 可选：隐藏状态栏，全屏展示 Logo -->
+        <item name="android:windowFullscreen">true</item>
+        <!-- 隐藏标题栏（继承自 NoActionBar，可省略） -->
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
