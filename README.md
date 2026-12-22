@@ -91,7 +91,7 @@
 
 | 文件 | 版本 | 大小 | 系统要求 |
 | --- | --- | --- | --- |
-| [release/app-release.apk](release/app-release.apk) | v1.1.0 | 约 10.1 MB | Android 7.0（API 24）及以上 |
+| [release/app-release.apk](https://github.com/cryBeechburg/Wooc/releases/tag/v1.1.0) | v1.1.0 | 约 10.1 MB | Android 7.0（API 24）及以上 |
 
 ## 免责声明
 
