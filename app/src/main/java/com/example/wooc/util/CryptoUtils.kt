@@ -93,7 +93,6 @@ object CryptoUtils {
 
     fun sm4CbcEncrypt(hexKey: String, hexIv: String, rawText: String): String {
         return try {
-//            val rawText = rawText.replace("\\\\","\\")
             println("sm4加密 -> key_iv: $hexKey; $hexIv")
             println("sm4加密 -> 明文: $rawText")
             // 1. 十六进制密钥、IV 转字节数组
